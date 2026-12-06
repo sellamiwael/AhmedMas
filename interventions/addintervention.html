@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ajouter une intervention | Vector Mecanic</title><base href="../"><style>
+:root{--navy:#0b1d32;--blue:#176bd2;--orange:#ff952c;--ink:#122335;--muted:#687b90;--line:#dce3e9;--bg:#f2f4f6}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px Arial,sans-serif}a{color:inherit;text-decoration:none}button,input,select{font:inherit}button,a.btn{cursor:pointer}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #ff952c;outline-offset:3px}header{height:70px;display:flex;align-items:center;justify-content:space-between;background:#fff;padding:0 4%;border-bottom:1px solid var(--line);gap:15px}.logo{display:flex;align-items:center;font-weight:900;font-size:19px;line-height:1;gap:7px}.logo small{display:block;letter-spacing:5px;font-size:9px;color:#3674a9;margin-top:5px}.toplink{font-size:12px;font-weight:bold;color:#176bd2}.topright{display:flex;align-items:center;gap:18px}.demo{font:11px monospace;letter-spacing:1px;color:#836022;background:#fff2d9;padding:7px 10px;border:1px solid #f1d8aa}.shell{display:grid;grid-template-columns:228px minmax(0,1fr);min-height:calc(100vh - 70px)}aside{background:var(--navy);color:#c2d0df;padding:26px 15px;display:flex;flex-direction:column;gap:8px}.side-caption{font:11px monospace;letter-spacing:2px;padding:0 12px 10px;color:#7895b0}.nav-link{padding:13px 12px;display:flex;gap:12px;align-items:center;font-weight:bold;font-size:13px;border-left:3px solid transparent}.nav-link:hover{background:#18314e}.nav-link.active{background:#1a3655;border-left-color:var(--orange);color:#fff}.ico{width:20px;height:20px;flex:none;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}.side-bottom{margin-top:auto;border-top:1px solid #2b4056;padding:16px 12px 8px;color:#8ba2b9;line-height:1.7;font-size:12px}.main{min-width:0}.banner{background-color:var(--navy);background-image:linear-gradient(#29415a60 1px,transparent 1px),linear-gradient(90deg,#29415a60 1px,transparent 1px);background-size:64px 64px;color:white;border-bottom:3px solid var(--orange);padding:32px 4% 54px}.eyebrow{font:11px monospace;letter-spacing:2px;color:#9eb2c9}.eyebrow:before{content:'— ';color:var(--orange)}h1{font-size:36px;letter-spacing:-1px;margin:12px 0 8px;font-weight:900}h1 span{color:var(--orange)}.banner p{color:#a6b6ca;margin:0;line-height:1.5}.content{padding:0 4% 30px;margin-top:-27px;position:relative;max-width:1450px}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:22px}.stat,.panel{background:#fff;border:1px solid var(--line);box-shadow:0 2px 7px #0b1d3207}.stat{padding:17px 20px;border-top:3px solid var(--orange)}.stat strong{font-size:26px;display:block;margin:8px 0 4px}.stat small,.muted{color:var(--muted)}.tag{font:11px monospace;letter-spacing:1.3px;text-transform:uppercase;color:var(--muted)}.stepbar{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:20px}.step{padding:8px 13px;border:1px solid var(--line);background:#fff;color:#52657b;display:flex;gap:8px;align-items:center;font-size:12px;font-weight:bold}.step b{font-family:monospace;color:#176bd2}.step.active{border-color:#176bd2;color:#176bd2;background:#e9f3ff}.panel{padding:20px;margin-bottom:18px;min-width:0}.panel-head{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:17px;flex-wrap:wrap}h2{font-size:19px;margin:0}h3{font-size:16px;margin:0 0 9px}.toolbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.search,select{border:1px solid #d3dce5;padding:10px 12px;background:white;color:var(--ink);min-width:0}.search{width:250px;max-width:100%}.btn,button{border:0;background:var(--blue);color:white;padding:11px 15px;font-weight:800;font-size:12px;display:inline-flex;align-items:center;justify-content:center;gap:7px;clip-path:polygon(0 0,94% 0,100% 22%,100% 100%,6% 100%,0 78%)}.btn.orange,button.orange{background:var(--orange);color:#16283b}.btn.outline,button.outline{background:white;color:var(--blue);border:1px solid #b2c9e5;clip-path:none}.btn.small,button.small{padding:8px 10px;font-size:11px}.btn:hover,button:hover{filter:brightness(.95)}.btn:focus-visible,button:focus-visible{clip-path:none}.tablewrap{overflow-x:auto}table{border-collapse:collapse;width:100%;text-align:left;white-space:nowrap}th{font:11px monospace;letter-spacing:.6px;text-transform:uppercase;color:#637b92;background:#f3f6f9;padding:12px 10px;border-bottom:1px solid var(--line)}td{padding:14px 10px;border-bottom:1px solid #e8edf1;vertical-align:middle}tbody tr:last-child td{border-bottom:0}tbody tr.selected{background:#edf5ff}tbody tr:hover{background:#f5f9fc}.id{font:11px monospace;color:#6d8298}.primary{font-weight:800;display:block;margin-bottom:4px}.sub{display:block;font-size:12px;color:var(--muted)}.badge{display:inline-block;font-size:11px;font-weight:bold;padding:5px 9px;border-radius:3px;background:#e7eef6;color:#375b7d}.badge.green{background:#e2f4eb;color:#187448}.badge.orange{background:#fff0dc;color:#a55a0b}.badge.blue{background:#e5f0ff;color:#176bd2}.badge.red{background:#fde9e8;color:#b13d3b}.plate{font:bold 12px monospace;border:1px solid #25384b;border-radius:3px;background:#fdfefe;padding:5px 8px;display:inline-block;white-space:nowrap}.details{display:grid;grid-template-columns:1fr 1fr;gap:16px}.detail-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:16px;margin:16px 0}.detail-grid div{border-left:2px solid var(--orange);padding:4px 10px;overflow-wrap:anywhere}.detail-grid strong{display:block;margin-top:6px}.detail-row{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.detail-row:last-child{border:0}.notice{background:#eaf2f9;border-left:3px solid #176bd2;padding:12px 15px;color:#52677e;font-size:12px;line-height:1.55;margin:12px 0}.empty{padding:28px 10px;text-align:center;color:var(--muted)}.invoice-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,.36fr);gap:16px;align-items:start}.invoice-paper{background:white;border:1px solid var(--line);padding:32px;box-shadow:0 3px 10px #11263b10;min-width:0}.invoice-heading{display:flex;justify-content:space-between;gap:18px;border-bottom:3px solid var(--orange);padding-bottom:22px;align-items:start}.invoice-heading h2{font-size:30px;letter-spacing:-.8px}.invoice-heading .tag{margin-top:6px}.invoice-address{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:22px 0;line-height:1.65}.invoice-paper table{white-space:normal}.invoice-paper th,.invoice-paper td{font-size:12px}.invoice-paper td:not(:first-child),.invoice-paper th:not(:first-child){text-align:right;white-space:nowrap}.totals{margin:20px 0 0 auto;max-width:300px}.total-row{display:flex;justify-content:space-between;padding:8px 0;gap:10px}.total-row.final{border-top:2px solid var(--navy);font-size:20px;font-weight:bold;color:var(--navy);padding-top:14px}.invoice-note{border-top:1px solid var(--line);padding-top:15px;margin-top:30px;color:var(--muted);font-size:11px;line-height:1.5}.pdf-actions{display:grid;gap:10px}.pdf-actions .btn,.pdf-actions button{width:100%}.money{white-space:nowrap;font-variant-numeric:tabular-nums}.footer{text-align:center;margin-top:25px;color:#738397;font:11px monospace;letter-spacing:.7px}.back{display:inline-block;color:#176bd2;font-weight:bold;margin-top:10px;font-size:12px}.selected-title{font-size:18px;line-height:1.3}.faded{color:#8494a4}.filter-note{color:#637b92;font-size:12px;margin:0 0 10px}
+@media(max-width:1050px){.shell{grid-template-columns:190px minmax(0,1fr)}.invoice-layout{grid-template-columns:1fr}.details{grid-template-columns:1fr}.panel{padding:16px}}@media(max-width:700px){header{height:auto;min-height:64px;padding:10px 4%;flex-wrap:wrap}.topright{gap:8px}.shell{display:block}aside{display:flex;flex-direction:row;overflow:auto;padding:8px;gap:3px;white-space:nowrap}.side-caption,.side-bottom{display:none}.nav-link{border-left:0;border-bottom:3px solid transparent;padding:10px;font-size:12px}.nav-link.active{border-bottom-color:var(--orange)}.nav-link .ico{width:16px}.banner{padding:25px 4% 50px}h1{font-size:27px}.stats{gap:6px}.stat{padding:12px 9px}.stat strong{font-size:21px}.tag{font-size:10px}.stat small{font-size:11px}.panel-head{align-items:start}.toolbar{width:100%}.search{width:100%}.invoice-paper{padding:15px}.invoice-heading{flex-wrap:wrap}.invoice-address{grid-template-columns:1fr}.invoice-paper th,.invoice-paper td{padding:9px 5px;font-size:11px}.step{padding:7px 9px}.toplink{font-size:11px}}@media print{@page{size:A4;margin:15mm}body{background:white}.shell{display:block}header,aside,.banner,.stats,.stepbar,.footer,.print-hide,.invoice-layout>div:not(.invoice-paper){display:none!important}.content{margin:0;padding:0;max-width:none}.invoice-layout{display:block}.invoice-paper{border:0;box-shadow:none;padding:0}.invoice-note{margin-top:25px}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+.actions-row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.btn.danger,button.danger{background:#fff;color:#b13d3b;border:1px solid #edc3c1;clip-path:none}.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.form-grid label{display:grid;gap:7px;color:#52657b;font-size:13px;font-weight:bold}.form-grid input,.form-grid select{width:100%;padding:12px;border:1px solid #ccd8e2;background:white;border-radius:0;color:#122335}.form-actions{margin-top:24px;display:flex;gap:10px;flex-wrap:wrap}.form-message{color:#b13d3b;line-height:1.5;margin-top:15px;font-size:13px}.form-grid .wide{grid-column:1/-1}button:disabled{cursor:not-allowed;opacity:.5}@media(max-width:650px){.form-grid{grid-template-columns:1fr}}
+/* Recherche des clients et des marques */
+.form-grid .lookup-label{display:flex;flex-direction:column;gap:7px;min-width:0}
+.lookup{position:relative;min-width:0}
+.form-grid .lookup input{padding-right:48px;font-weight:normal}
+.lookup .lookup-toggle{position:absolute;right:1px;top:1px;bottom:1px;width:43px;background:#fff;color:#176bd2;clip-path:none;padding:0;display:grid;place-items:center;border:0;border-left:1px solid #dce3e9}
+.lookup-toggle svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8}
+.lookup .lookup-list{position:absolute;z-index:20;top:calc(100% + 4px);left:0;right:0;background:white;border:1px solid #bdcddd;box-shadow:0 8px 20px #12233526;max-height:270px;overflow:auto}
+.lookup-list[hidden]{display:none}
+.lookup-option{padding:10px 13px;cursor:pointer;border-bottom:1px solid #e8eef4;color:#122335;font-size:14px;font-weight:600}
+.lookup-option small{display:block;margin-top:4px;font-weight:normal;color:#52657b;font-size:12px}
+.lookup-option:hover,.lookup-option[aria-selected="true"]{background:#e9f2fc;color:#125caf}
+.lookup-hint{padding:10px 13px;color:#65788c;font-size:12px;line-height:1.4;font-weight:normal}
+.lookup-label .field-help{font-size:11px;color:#52657b;font-weight:normal;line-height:1.45}
+
+.form-grid textarea{width:100%;padding:12px;border:1px solid #ccd8e2;background:white;color:#122335;font:inherit;resize:vertical;min-height:90px}
+.lines-section{border-top:1px solid var(--line);padding-top:16px;margin-top:8px;min-width:0}
+.edit-line{display:grid;grid-template-columns:minmax(160px,2fr) minmax(70px,.5fr) minmax(120px,1fr) auto;gap:10px;align-items:end;padding:9px 0;border-bottom:1px solid var(--line)}
+.edit-line button{height:42px}.job-note{white-space:pre-wrap;overflow-wrap:anywhere}.form-grid .field-help{font-size:11px;color:#52657b;font-weight:normal}.invoice-table{margin-bottom:14px}
+@media(max-width:800px){.edit-line{grid-template-columns:1fr 1fr}.edit-line label:first-child{grid-column:1/-1}.edit-line button{justify-self:start}}
+
+/* Intervention types and conditional service fields. */
+.typed-line{grid-template-columns:minmax(155px,1.12fr) minmax(155px,1.45fr) minmax(65px,.4fr) minmax(110px,.8fr) auto;align-items:end;gap:10px;padding:15px 0}
+.typed-line>label{min-width:0}
+.line-service-extra{grid-column:1/-1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;background:#eff5fa;border-left:3px solid #176bd2;padding:12px 15px;margin-top:3px;align-items:end}
+.line-service-extra[hidden]{display:none}
+.service-extra-heading{grid-column:1/-1;color:#176bd2;font-size:13px;font-weight:bold}
+.service-hint{grid-column:1/-1;color:#52657b;font-size:12px;line-height:1.5}
+.service-detail-text{display:block;color:#52657b;font-size:12px;font-weight:normal;line-height:1.6;white-space:normal;margin-top:4px;max-width:400px}
+.line-intro{margin-bottom:8px}
+@media(max-width:1200px){.typed-line{grid-template-columns:repeat(2,minmax(0,1fr))}.typed-line>label:first-child{grid-column:auto}.typed-line>button{justify-self:start}.line-service-extra{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:500px){.typed-line{grid-template-columns:1fr}.line-service-extra{grid-template-columns:1fr}.typed-line>label:first-child{grid-column:auto}}
+
+/* Additional styles for this form only. */
+.simple-line{border:1px solid #d7e2eb;border-radius:0;padding:12px 14px;margin-top:12px;background:#fff}
+.line-number{font-size:11px;letter-spacing:.7px;text-transform:uppercase;color:#637b92;font-weight:700;margin-bottom:9px}
+.simple-main{display:grid;grid-template-columns:minmax(190px,1.6fr) minmax(85px,.45fr) minmax(130px,.8fr) auto;gap:10px;align-items:end}
+.simple-main label{min-width:0}
+.simple-main .line-remove{height:42px}
+.simple-line .line-service-extra{margin-top:12px}
+.suggest-control{position:relative;display:block;min-width:0}
+.form-grid .suggest-control input{padding-right:36px}
+.suggest-control .suggest-open{position:absolute;right:1px;top:1px;bottom:1px;width:33px;background:#f2f6fb;color:#176bd2;padding:0;border:0;border-left:1px solid #dce3e9;clip-path:none;font-size:20px;font-weight:bold}
+.vehicle-summary{background:#eaf4ff;border-left:3px solid #176bd2;color:#1761af;padding:8px 10px;font-size:12px;font-weight:600}.vehicle-summary[hidden]{display:none}
+.success-message{color:#157038;font-weight:bold}
+@media(max-width:1200px){.simple-main{grid-template-columns:repeat(2,minmax(0,1fr))}.simple-main .line-remove{justify-self:start}}
+@media(max-width:500px){.simple-main{grid-template-columns:1fr}}
+
+
+@media(min-width:1201px){.simple-main{grid-template-columns:minmax(120px,1fr) minmax(135px,1.2fr) minmax(65px,.4fr) minmax(100px,.65fr) minmax(75px,.45fr) auto}}
+
+.part-reference[hidden]{display:none!important}
+@media(min-width:1201px){.simple-main:has(.part-reference:not([hidden])){grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style></head>
+<body><header><a class="logo" href="index.html"><svg width="42" height="45" viewBox="0 0 42 45"><path d="M20 3 36 12 36 32 20 42 4 32 4 12Z" fill="none" stroke="#142b40" stroke-width="3"/><path d="M9 14 20 31 37 4" fill="none" stroke="#2177c9" stroke-width="5"/></svg><div>VECTOR<small>MECANIC</small></div></a><div class="topright"><span class="demo">MODE DÉMO</span><a class="toplink" href="index.html">← Retour à l'accueil</a></div></header>
+<div class="shell"><aside aria-label="Navigation atelier"><div class="side-caption">ESPACE ATELIER</div><a class="nav-link " href="index.html" ><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 3l9 7v11H3z"/><path d="M9 21v-7h6v7"/></svg>Accueil</a><a class="nav-link " href="clients/clients.html" ><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20v-3a6 6 0 0 1 12 0v3M16 5a3 3 0 0 1 0 6m1 3a5 5 0 0 1 4 5"/></svg>Clients</a><a class="nav-link " href="vehicules/vehicules.html" ><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 9 2-5h10l2 5M3 10h18v7H3zm2 7v3m14-3v3M6 13h2m8 0h2"/></svg>Véhicules</a><a class="nav-link active" href="interventions/interventions.html" aria-current=page><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6 4 4 4-4a6 6 0 0 1-7 8L7 22l-5-5 8-8a6 6 0 0 1 8-7z"/></svg>Interventions</a><a class="nav-link " href="devis/devis.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8m-8 4h5"/></svg>Devis</a><a class="nav-link " href="factures/factures.html" ><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h10l4 4v14H5zM14 3v5h5M8 12h8m-8 4h8"/></svg>Factures</a><a class="nav-link " href="livraisons/livraisons.html"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h11l5 5v11H4zM15 4v5h5M7 15l3 3 6-6"/></svg>Bon de livraison</a><a class="nav-link " href="statistiques/statistiques.html" ><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v18h18M7 16v-4m5 4V7m5 9V4"/></svg>Statistiques</a><div class="side-bottom">VECTOR MECANIC · SFAX<br>Gestion de l'atelier<br>Version de démonstration</div></aside>
+<main class="main"><section class="banner"><div class="eyebrow">ESPACE ATELIER / MODULE 03</div><h1>Ajouter une intervention.</h1><p>Renseignez les informations du dossier.</p></section><div class="content"><section class="panel" style="margin-top:0"><div class="panel-head"><h2>Ajouter une intervention</h2><a class="btn outline" href="interventions/interventions.html">← Retour à la liste</a></div><p class="notice">Prototype : utilisez uniquement des données de démonstration. Les champs marqués * sont obligatoires.</p><form id="edit-form"><div id="fields" class="form-grid"></div><div class="form-message" id="form-message" role="alert"></div><div class="form-actions"><button class="orange" type="submit">Enregistrer</button><button class="outline" type="submit" id="save-next" name="action" value="next">Enregistrer et créer facture</button><a class="btn outline" id="cancel" href="interventions/interventions.html">Annuler</a></div></form></section><p class="footer">VECTOR MECANIC · DONNÉES FICTIVES · PROTOTYPE STATIQUE</p></div></main></div>
+<script>
+
+const seed={clients:[{"id": "CL-001", "nom": "Wael Sellami", "tel": "21 399 585", "tel2": "55 812 406", "email": "wael@example.com", "ville": "Sfax", "depuis": "12/01/2026"}, {"id": "CL-002", "nom": "Morched Masmoudi", "tel": "97 858 320", "tel2": "23 674 951", "email": "morched@example.com", "ville": "Sfax", "depuis": "08/03/2026"}, {"id": "CL-003", "nom": "Fatma Masmoudi", "tel": "50 231 654", "tel2": "98 345 672", "email": "fatma@example.com", "ville": "Sfax", "depuis": "21/04/2026"}, {"id": "CL-004", "nom": "Ahmed Masmoudi", "tel": "22 000 000", "tel2": "52 716 843", "email": "ahmed@example.com", "ville": "Sfax", "depuis": "02/09/2026"}],cars:[{"id": "VH-001", "cid": "CL-001", "marque": "Volkswagen", "modele": "Polo 7", "annee": 2018, "plaque": "7816 TN 192", "km": 98500, "energie": "Essence"}, {"id": "VH-002", "cid": "CL-002", "marque": "Ford", "modele": "Focus", "annee": 2019, "plaque": "1234 TN 127", "km": 112300, "energie": "Diesel"}, {"id": "VH-003", "cid": "CL-003", "marque": "Land Rover", "modele": "Range Rover", "annee": 2021, "plaque": "RS 12345678", "km": 62000, "energie": "Diesel"}, {"id": "VH-004", "cid": "CL-004", "marque": "Ford", "modele": "Escort", "annee": 1998, "plaque": "1234 TN 64", "km": 187300, "energie": "Essence"}],jobs:[
+{id:'INT-001',vid:'VH-001',date:'05/12/2026',type:'Vidange & filtres',status:'Terminée',km:98500,note:'Remplacement de l’huile moteur et du filtre à huile. Contrôle des niveaux effectué.',lignes:[['Huile moteur 5W-30 (litre)',4,25],['Filtre à huile',1,18],['Main-d’œuvre – vidange',1,35]],invoice:'FAC-2026-001',payment:'Payée'},
+{id:'INT-002',vid:'VH-002',date:'06/12/2026',type:'Freinage',status:'En cours',km:112300,note:'Remplacement des plaquettes avant et contrôle des disques.',lignes:[['Jeu de plaquettes avant',1,150],['Main-d’œuvre – freinage',1,60]],invoice:null},
+{id:'INT-003',vid:'VH-003',date:'04/12/2026',type:'Diagnostic électronique',status:'Terminée',km:62000,note:'Lecture des codes défauts, contrôle électronique et remise à zéro.',lignes:[['Diagnostic électronique',1,60],['Contrôle et essai',1,25]],invoice:'FAC-2026-002',payment:'À payer'},
+{id:'INT-004',vid:'VH-004',date:'06/12/2026',type:'Réparation mécanique',status:'Terminée',km:187300,note:'Remplacement du kit de distribution et de la pompe à eau.',lignes:[['Kit de distribution',1,240],['Pompe à eau',1,95],['Liquide de refroidissement',2,15],['Main-d’œuvre – distribution',1,130]],invoice:null},
+{id:'INT-005',vid:'VH-001',date:'07/12/2026',type:'Climatisation',status:'Planifiée',km:98500,note:'Contrôle du circuit et recherche de fuite prévue.',lignes:[['Contrôle climatisation',1,50]],invoice:null}]};
+// Un devis fictif pour la première ouverture du prototype uniquement.
+seed.devis=[{id:'DEV-2026-001',vid:'VH-004',jobId:null,date:'06/12/2026',status:'Brouillon',lignes:[['Kit de distribution',1,240,'Réparation mécanique',{},'piece',0,'EX-KD-001'],['Main-d’œuvre – distribution',1,130,'Réparation mécanique',{},'labour',0,'']],snapshot:{client:{...seed.clients[3]},vehicle:{...seed.cars[3]},km:seed.cars[3].km,type:'Réparation mécanique'}}];
+const KEY='vector-mecanic-demo-v3';
+let useHash=location.protocol==='file:';
+let db;
+try{if(!useHash){const saved=localStorage.getItem(KEY);if(saved)db=JSON.parse(saved);localStorage.setItem(KEY,JSON.stringify(db||seed));}}catch(e){useHash=true;}
+if(useHash&&location.hash.startsWith('#vm=')){try{db=JSON.parse(decodeURIComponent(location.hash.slice(4)));}catch(e){db=null;}}
+if(!db||!Array.isArray(db.clients)||!Array.isArray(db.cars)||!Array.isArray(db.jobs))db=JSON.parse(JSON.stringify(seed));
+const clients=db.clients,cars=db.cars,jobs=db.jobs;
+
+// Nature comptable distincte du type d’intervention. Les anciens libellés restent compatibles.
+function lineNature(l){
+ const explicit=l[5];if(explicit==='piece'||explicit==='labour')return explicit;
+ const name=String(l[0]||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/œ/g,'oe');
+ return /^(main[\s-]*d[’'\s-]*oeuvre|diagnostic|controle|essai|lecture|effacement|geometrie|parallelisme|reglage|montage|equilibrage|permutation|recherche|reparation|vidange|recharge|entretien|remplacement|cardonniste)\b/.test(name)?'labour':'piece';
+}
+function natureOptions(value){
+ return '<option value="">Choisir…</option>'+[['piece','Pièces de rechange'],['labour','Main-d’œuvre']].map(([v,t])=>'<option value="'+v+'" '+(value===v?'selected':'')+'>'+t+'</option>').join('');
+}
+function clientSearchMatch(c,term){
+ const q=String(term).trim(),digits=q.replace(/\D/g,'');
+ return searchMatch(Object.values(c).join(' '),q)||(/^[\d\s()+.-]+$/.test(q)&&!!digits&&[c.tel,c.tel2].some(p=>String(p||'').replace(/\D/g,'').includes(digits)));
+}
+
+
+// Montants en millimes : remise arrondie par ligne, TVA sur le total net HT.
+function validDiscount(value){return value===''||value==null||(Number.isFinite(Number(value))&&Number(value)>=0&&Number(value)<=100&&Math.abs(Number(value)*100-Math.round(Number(value)*100))<1e-6);}
+function lineReference(l){return lineNature(l)==='piece'?String(l[7]??'').trim().slice(0,24):'';}
+function lineDiscount(l){return validDiscount(l[6])?Number(l[6]||0):0;}
+function lineMoney(l){
+ const gross=Math.round((Number(l[1])||0)*(Number(l[2])||0)*1000);
+ const discount=Math.round(gross*Math.round(lineDiscount(l)*100)/10000);
+ return {gross,discount,net:gross-discount};
+}
+function documentAmounts(lines){
+ const sums=lines.reduce((s,l)=>{const m=lineMoney(l);s.gross+=m.gross;s.discount+=m.discount;s.net+=m.net;return s;},{gross:0,discount:0,net:0});
+ const tax=Math.round(sums.net*19/100);
+ return {gross:sums.gross/1000,discount:sums.discount/1000,ht:sums.net/1000,tax:tax/1000,ttc:(sums.net+tax)/1000};
+}
+function discountLabel(value){return Number(value||0).toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2});}
+
+for(const j of jobs){
+ const legacyType=j.type||'Autre';
+ j.lignes=j.lignes.map(l=>[l[0],l[1],l[2],l[3]||legacyType,l[4]||{},lineNature(l),lineDiscount(l),lineReference(l)]);
+ if(j.invoice){j.invoiceLines=(j.invoiceLines||j.lignes).map(l=>[l[0],l[1],l[2],l.length>=4?l[3]:legacyType,l[4]||{},lineNature(l),lineDiscount(l),lineReference(l)]);if(!j.invoiceDate)j.invoiceDate=j.date;}
+}
+function stateHash(){return '#vm='+encodeURIComponent(JSON.stringify(db));}
+function persist(){if(!useHash){try{localStorage.setItem(KEY,JSON.stringify(db));return;}catch(e){useHash=true;}}history.replaceState(null,'',location.href.split('#')[0]+stateHash());}
+function urlWithState(href){return useHash?href.split('#')[0]+stateHash():href;}
+function go(href){persist();location.href=new URL(urlWithState(href),document.baseURI).href;}
+document.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(!a||!useHash||e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;const href=a.getAttribute('href');if(/^(?:[a-z]+\/)*[a-z]+\.html(?:\?|$)/i.test(href)){e.preventDefault();location.href=new URL(urlWithState(href),document.baseURI).href;}});
+function refreshPage(){persist();location.reload();}
+function dateFr(){return new Date().toLocaleDateString('fr-FR');}
+function nextId(prefix,arr){let n=1;while(arr.some(x=>x.id===prefix+String(n).padStart(3,'0')))n++;return prefix+String(n).padStart(3,'0');}
+const $=id=>document.getElementById(id), q=new URLSearchParams(location.search);
+const findClient=id=>clients.find(c=>c.id===id), findCar=id=>cars.find(v=>v.id===id), findJob=id=>jobs.find(j=>j.id===id);
+const carName=v=>v.marque+' '+v.modele, clientOf=v=>findClient(v.cid), carOf=j=>findCar(j.vid), clientOfJob=j=>clientOf(carOf(j));
+const fmt=n=>Number(n).toLocaleString('fr-FR',{minimumFractionDigits:3,maximumFractionDigits:3})+' DT', km=n=>n.toLocaleString('fr-FR')+' km';
+const total=j=>documentAmounts(j.lignes).ht, esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const badge=s=>'<span class="badge '+({'Terminée':'green','En cours':'orange','Planifiée':'blue','Payée':'green','À payer':'orange','Brouillon':'blue'}[s]||'')+'">'+esc(s)+'</span>';
+const link=(name,url,kind='outline small')=>'<a class="btn '+kind+'" href="'+url+'">'+name+'</a>';
+const searchMatch=(value,term)=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().includes(term.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase());
+
+const lookupIcon='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>';
+function lookupMarkup(id,label,help){
+ return '<div class="lookup-label"><label for="'+id+'">'+label+'</label><div class="lookup"><input id="'+id+'" name="'+id+'" type="text" required maxlength="'+(id==='vehicle-search'?100:40)+'" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="'+id+'-list" aria-describedby="'+id+'-help"><button id="'+id+'-toggle" class="lookup-toggle" type="button" aria-label="'+(id==='vehicle-search'?'Rechercher un client':'Rechercher une marque')+'">'+lookupIcon+'</button><div id="'+id+'-list" class="lookup-list" role="listbox" aria-label="'+(id==='vehicle-search'?'Clients correspondants':'Marques correspondantes')+'" hidden></div></div><small class="field-help" id="'+id+'-help">'+help+'</small></div>';
+}
+function initLookup(id,items,choose,changed,filter){
+ const input=$(id),list=$(id+'-list'),toggle=$(id+'-toggle');
+ let matching=[],active=-1;
+ function close(){list.hidden=true;input.setAttribute('aria-expanded','false');input.removeAttribute('aria-activedescendant');active=-1;}
+ function draw(clear=false){
+  let term=clear?'':input.value.trim();
+  const results=items.filter(x=>filter(x,term)), count=results.length;
+  matching=results.slice(0,30);active=-1;
+  list.innerHTML=matching.map((x,i)=>'<div id="'+id+'-opt-'+i+'" role="option" aria-selected="false" class="lookup-option" data-index="'+i+'">'+esc(x.label)+(x.sub?'<small>'+esc(x.sub)+'</small>':'')+'</div>').join('')+(count>30?'<div class="lookup-hint">30 premiers résultats sur '+count+' — affinez votre recherche.</div>':!count?'<div class="lookup-hint">'+(id==='marque'?'Aucune marque correspondante. Vous pouvez saisir cette marque.':'Aucun véhicule correspondant.')+'</div>':'');
+  list.hidden=false;input.setAttribute('aria-expanded','true');input.removeAttribute('aria-activedescendant');
+ }
+ function select(i){const x=matching[i];if(!x)return;input.value=x.label;choose(x);close();}
+ function highlight(i){active=i;list.querySelectorAll('[role=option]').forEach((option,j)=>option.setAttribute('aria-selected',String(j===i)));const el=$(id+'-opt-'+i);if(el){input.setAttribute('aria-activedescendant',el.id);el.scrollIntoView({block:'nearest'});}}
+ input.addEventListener('input',()=>{changed();draw();});
+ input.addEventListener('focus',()=>draw(true));
+ toggle.addEventListener('pointerdown',e=>e.preventDefault());
+ toggle.addEventListener('click',()=>{if(!list.hidden){close();return;}input.focus();draw(true);});
+ list.addEventListener('pointerdown',e=>{if(e.target.closest('[data-index]'))e.preventDefault();});
+ list.addEventListener('click',e=>{const el=e.target.closest('[data-index]');if(el)select(Number(el.dataset.index));});
+ input.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){close();return;}
+  if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();if(list.hidden)draw();if(matching.length)highlight(active<0?(e.key==='ArrowDown'?0:matching.length-1):Math.max(0,Math.min(matching.length-1,active+(e.key==='ArrowDown'?1:-1))));}
+  if(e.key==='Enter'&&!list.hidden&&(active>=0||id==='vehicle-search')){e.preventDefault();if(active>=0)select(active);else if(matching.length===1)select(0);}
+  if(e.key==='Tab')close();
+ });
+ document.addEventListener('pointerdown',e=>{if(!input.parentElement.contains(e.target))close();});
+ input.addEventListener('blur',e=>{if(!input.parentElement.contains(e.relatedTarget))close();});
+}
+
+const jobTypes=['Vidange & filtres','Freinage','Diagnostic électronique','Réparation mécanique','Climatisation','Géométrie','Distribution','Pneumatiques','Électricité','Batterie','Suspension','Autre'];
+const jobStatuses=['Planifiée','En cours','Terminée'];
+const paymentStatuses=['À payer','Payée'];
+const val=id=>$(id).value.trim();
+const toISO=s=>s?String(s).split('/').reverse().join('-'):'';
+const toFR=s=>s.split('-').reverse().join('/');
+const todayISO=()=>{const d=new Date();return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');};
+function optionList(items){return '<option value=""></option>'+items.map(([v,t])=>'<option value="'+esc(v)+'">'+esc(t)+'</option>').join('');}
+function formInput(id,label,value='',attrs=''){return '<label for="'+id+'">'+label+'<input id="'+id+'" value="'+esc(value)+'" '+attrs+'></label>';}
+function formSelect(id,label,items){return '<label for="'+id+'">'+label+'<select id="'+id+'" required>'+optionList(items)+'</select></label>';}
+
+function interventionTypes(lines){return [...new Set(lines.map(l=>l[3]).filter(Boolean))].join(' / ')||'Autre';}
+function validateServiceDetails(lines){
+ for(const l of lines){
+  const d=l[4]||{};
+  for(const key of ['mileage','nextKm','grams','capacity']){
+   if(d[key]!==undefined&&d[key]!==''&&(!Number.isInteger(Number(d[key]))||Number(d[key])<0||Number(d[key])>9999999))return 'Vérifiez les valeurs numériques des informations complémentaires.';
+  }
+  if(d.nextKm!==undefined&&d.nextKm!==''&&(d.mileage===undefined||d.mileage===''||Number(d.nextKm)<=Number(d.mileage)))return 'Le prochain kilométrage doit être supérieur au kilométrage de cette opération.';
+ }
+ return '';
+}
+function updateVehicleMileage(j){
+ if(j.status!=='Terminée')return;
+ const car=findCar(j.vid);
+ if(car&&Number.isFinite(Number(j.km)))car.km=Math.max(Number(car.km)||0,Number(j.km));
+}
+
+// Local to this page: the other modules keep their existing shared code.
+const simpleCatalog={
+ 'Vidange & filtres':{label:'Pièce / opération',items:['Vidange moteur','Huile moteur','Filtre à huile','Filtre à air','Filtre à carburant','Filtre habitacle','Vidange + filtre à huile','Main-d’œuvre – vidange'],fields:[
+  ['mileage','Kilométrage actuel (km)','number'],['nextKm','Prochaine vidange (km)','number'],['oil','Type / viscosité de l’huile','suggest',['0W-20','0W-30','5W-20','5W-30','5W-40','10W-40','15W-40','20W-50']]]},
+ 'Freinage':{label:'Pièce contrôlée / remplacée',items:['Plaquettes de frein','Disques de frein','Liquide de frein','Étrier de frein','Tambour de frein','Mâchoires de frein','Flexible de frein','Capteur ABS','Contrôle freinage','Main-d’œuvre – freinage'],fields:[
+  ['mileage','Kilométrage au contrôle (km)','number'],['axle','Position','select',['Avant','Arrière','Avant et arrière']]]},
+ 'Diagnostic électronique':{label:'Opération',items:['Diagnostic électronique','Lecture des défauts','Effacement des défauts','Contrôle des capteurs','Contrôle du calculateur','Contrôle et essai'],fields:[['code','Code défaut / diagnostic','suggest',['Aucun défaut détecté','Voyant moteur','Voyant ABS','Voyant airbag','Défaut de capteur','Défaut électrique']]]},
+ 'Réparation mécanique':{label:'Pièce contrôlée / remplacée',items:['Embrayage','Pompe à eau','Alternateur','Démarreur','Radiateur','Thermostat','Bougies','Injecteurs','Courroie accessoires','Joint de culasse','Support moteur','Turbo','Main-d’œuvre mécanique'],fields:[['reference','Référence / précision (facultatif)','text']]},
+ 'Climatisation':{label:'Opération',items:['Recharge climatisation','Recherche de fuite','Contrôle climatisation','Compresseur','Condenseur','Filtre habitacle','Réparation climatisation'],fields:[['refrigerant','Type de réfrigérant','suggest',['R134a','R1234yf','R12']],['grams','Quantité de réfrigérant (g)','number']]},
+ 'Géométrie':{label:'Opération',items:['Parallélisme','Géométrie avant','Géométrie complète','Contrôle de l’alignement','Réglage du carrossage'],fields:[['axle','Essieu contrôlé','select',['Avant','Arrière','Avant et arrière']]]},
+ 'Distribution':{label:'Pièce / opération',items:['Courroie de distribution','Kit de distribution','Chaîne de distribution','Pompe à eau','Galet tendeur','Main-d’œuvre – distribution'],fields:[['mileage','Kilométrage au remplacement (km)','number'],['nextKm','Prochain remplacement (km)','number'],['kit','Type de kit','suggest',['Kit courroie','Kit courroie + pompe à eau','Kit chaîne','Galet tendeur']]]},
+ 'Pneumatiques':{label:'Opération',items:['Remplacement de pneu','Montage de pneu','Réparation crevaison','Équilibrage','Permutation','Contrôle de pression','Valve de pneu'],fields:[['mileage','Kilométrage au montage (km)','number'],['dimension','Dimension des pneus','suggest',['155/70 R13','165/70 R14','175/65 R14','185/60 R15','185/65 R15','195/65 R15','205/55 R16','205/60 R16','215/55 R17','225/45 R17','225/55 R18','235/55 R18']],['position','Position','select',['Avant','Arrière','Les quatre pneus']]]},
+ 'Électricité':{label:'Élément contrôlé / remplacé',items:['Alternateur','Démarreur','Fusible','Relais','Ampoule','Feu avant','Feu arrière','Faisceau électrique','Capteur','Lève-vitre','Contrôle électrique'],fields:[['reference','Référence / précision (facultatif)','text']]},
+ 'Batterie':{label:'Opération',items:['Remplacement batterie','Contrôle batterie','Recharge batterie','Contrôle des cosses'],fields:[['capacity','Capacité de batterie (Ah)','number'],['reference','Type de batterie','suggest',['Standard','EFB','AGM']]]},
+ 'Suspension':{label:'Pièce contrôlée / remplacée',items:['Amortisseur','Ressort','Rotule','Triangle de suspension','Biellette','Silentbloc','Butée d’amortisseur','Contrôle suspension'],fields:[['axle','Position','select',['Avant','Arrière','Avant et arrière']]]},
+ 'Autre':{label:'Opération',items:['Contrôle général','Entretien courant','Remplacement de pièce','Réparation','Main-d’œuvre'],fields:[]}
+};
+const simpleStandalone=!/\/interventions\/[^/]+\.html$/i.test(location.pathname);
+function simpleVehicleMarkup(){
+ return '<div class="lookup-label"><label for="vehicle-search">Véhicule *</label><div class="lookup"><input id="vehicle-search" type="text" autocomplete="off" maxlength="160" required role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="vehicle-search-list" aria-describedby="vehicle-search-help"><button type="button" class="lookup-toggle" id="vehicle-search-toggle" aria-label="Rechercher un véhicule">'+lookupIcon+'</button><div id="vehicle-search-list" class="lookup-list" role="listbox" aria-label="Véhicules correspondants" hidden></div></div><small class="field-help" id="vehicle-search-help">Rechercher par immatriculation, marque, modèle ou nom du client.</small><input type="hidden" id="vid"><div id="vehicle-summary" class="vehicle-summary" hidden></div></div>';
+}
+function simpleVehicleLookup(){
+ const input=$('vehicle-search'),selected=$('vid'),summary=$('vehicle-summary');
+ const normalize=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ const items=cars.map(v=>{const c=clientOf(v);return {id:v.id,label:carName(v)+' · '+v.plaque,sub:c.nom+' · '+km(v.km),search:normalize([carName(v),v.plaque,c.nom,v.id,c.tel,c.tel2].join(' ')),plate:normalize(v.plaque).replace(/\s+/g,''),phones:[c.tel,c.tel2].filter(Boolean).map(t=>t.replace(/\D/g,''))};});
+ const match=(x,t)=>{const term=normalize(t).trim();return !term||term.split(/\s+/).every(p=>x.search.includes(p))||x.plate.includes(term.replace(/\s+/g,''))||(/^[\d\s+()-]+$/.test(term)&&term.replace(/\D/g,'')&&x.phones.some(p=>p.includes(term.replace(/\D/g,''))));};
+ function choose(x){selected.value=x.id;input.value=x.label;input.setCustomValidity('');summary.hidden=false;summary.textContent=x.sub;}
+ function clear(){selected.value='';input.setCustomValidity(input.value.trim()?'Sélectionnez un véhicule dans la liste.':'');summary.hidden=true;summary.textContent='';}
+ initLookup('vehicle-search',items,choose,clear,match);
+ const initial=items.find(x=>x.id===q.get('vehicule'));if(initial)choose(initial);
+}
+function savedWorkshopLines(){
+ return [...jobs.flatMap(j=>[...(j.lignes||[]),...(j.invoiceLines||[]),...(j.delivery?.lines||[]).map(l=>[l.designation,l.quantity,l.price,l.type,{},l.nature,l.discount,l.reference])]),...(db.devis||[]).flatMap(d=>d.lignes||[])];
+}
+function uniqueSuggestions(values,limit=80){
+ const seen=new Set();return values.map(v=>String(v??'').trim()).filter(v=>{const k=v.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();if(!v||seen.has(k))return false;seen.add(k);return true;}).slice(0,limit);
+}
+function suggestionList(id,values){return '<datalist id="'+id+'">'+uniqueSuggestions(values).map(v=>'<option value="'+esc(v)+'"></option>').join('')+'</datalist>';}
+
+// Native datalist autocomplete accepts a suggested item or a custom value.
+function simpleSuggestion(key,label,value,options,uid,required=false){
+ const id='suggest-'+uid+'-'+key;
+ return '<label>'+esc(label)+(required?' *':'')+'<span class="suggest-control"><input type="text" data-service-field="'+esc(key)+'" value="'+esc(value??'')+'" maxlength="'+(key==='operation'?48:80)+'" list="'+id+'" autocomplete="off" '+(required?'required':'')+'><button type="button" class="suggest-open" aria-label="Afficher les choix : '+esc(label)+'" title="Afficher les choix">⌄</button><datalist id="'+id+'">'+options.map(v=>'<option value="'+esc(v)+'"></option>').join('')+'</datalist></span></label>';
+}
+function simpleServiceMarkup(type,data,uid){
+ const spec=simpleCatalog[type];if(!spec)return '';
+ const operation=simpleSuggestion('operation',spec.label,data.operation||'',[...savedWorkshopLines().filter(l=>l[3]===type).map(l=>l[0]).filter(Boolean),...spec.items],uid,true);
+ const fields=spec.fields.map(([key,label,kind,options])=>{
+  if(kind==='suggest'||kind==='text')return simpleSuggestion(key,label,data[key]||'',[...savedWorkshopLines().filter(l=>l[3]===type).map(l=>l[4]?.[key]).filter(Boolean),...(options||[])],uid);
+  if(kind==='select')return '<label>'+esc(label)+'<select data-service-field="'+key+'"><option value=""></option>'+options.map(o=>'<option value="'+esc(o)+'" '+(o===data[key]?'selected':'')+'>'+esc(o)+'</option>').join('')+'</select></label>';
+  return '<label>'+esc(label)+'<input data-service-field="'+key+'" type="'+kind+'" value="'+esc(data[key]??'')+'" '+(kind==='number'?'min="0" max="9999999" step="1" inputmode="numeric"':'maxlength="80"')+'></label>';
+ }).join('');
+ return '<div class="service-extra-heading">Informations sur l’opération · '+esc(type)+'</div>'+operation+fields+(spec.fields.some(f=>f[0]==='nextKm')?'<div class="service-hint">Le prochain kilométrage est à renseigner selon les préconisations du constructeur.</div>':'');
+}
+function simpleLineEditor(){
+ const root=$('line-editor');let rows=[{type:'',nature:'',qty:1,price:'',data:{},uid:1}],counter=1;
+ function readRows(){return [...root.querySelectorAll('.simple-line')].map(r=>({uid:Number(r.dataset.uid),type:r.querySelector('.line-type').value,nature:r.querySelector('.line-nature').value,qty:r.querySelector('.line-qty').value,price:r.querySelector('.line-price').value,discount:r.querySelector('.line-discount').value,reference:r.querySelector('.line-reference').value,data:Object.fromEntries([...r.querySelectorAll('[data-service-field]')].map(f=>[f.dataset.serviceField,f.value.trim()]).filter(([,v])=>v!==''))}));}
+ function calc(){const sum=documentAmounts(readRows().map(r=>['',r.qty,r.price,'',{},'',r.discount])).ht;$('line-total').textContent=fmt(sum);}
+ function render(){
+ root.innerHTML=rows.map((r,i)=>'<div class="simple-line" data-uid="'+r.uid+'"><div class="line-number">Ligne '+(i+1)+'</div><div class="simple-main"><label>Nature *<select class="line-nature" required>'+natureOptions(r.nature)+'</select></label><label class="part-reference" '+(r.nature==='piece'?'':'hidden')+'>Référence<input class="line-reference" maxlength="24" list="vm-part-refs" autocomplete="off" value="'+esc(r.reference??'')+'" '+(r.nature==='piece'?'':'disabled')+'></label><label>Type d’intervention *<select class="line-type" required><option value=""></option>'+jobTypes.map(t=>'<option value="'+esc(t)+'" '+(t===r.type?'selected':'')+'>'+esc(t)+'</option>').join('')+'</select></label><label>Qté *<input class="line-qty" type="number" min="1" max="999" step="1" required value="'+esc(r.qty)+'"></label><label>Prix unitaire HT (DT) *<input class="line-price" type="number" min="0" max="99999.999" step="0.001" required value="'+esc(r.price)+'"></label><label>R% (remise)<input class="line-discount" type="number" min="0" max="100" step="0.01" value="'+esc(r.discount??0)+'"></label><button type="button" class="danger small line-remove" data-row="'+i+'" '+(rows.length===1?'disabled':'')+'>Supprimer</button></div><div class="line-service-extra" '+(r.type?'':'hidden')+'>'+simpleServiceMarkup(r.type,r.data,r.uid)+'</div></div>').join('')+suggestionList('vm-part-refs',savedWorkshopLines().filter(l=>lineNature(l)==='piece').map(l=>l[7]));
+ $('add-line').disabled=rows.length>=10;calc();
+ }
+ $('add-line').addEventListener('click',()=>{rows=readRows();if(rows.length<10)rows.push({type:'',nature:'',qty:1,price:'',data:{},uid:++counter});render();});
+ root.addEventListener('input',calc);
+ root.addEventListener('change',e=>{if(e.target.classList.contains('line-nature')){const label=e.target.closest('.simple-line').querySelector('.part-reference');label.hidden=e.target.value!=='piece';label.querySelector('input').disabled=label.hidden;}if(e.target.classList.contains('line-type')){
+  const r=e.target.closest('.simple-line'),extra=r.querySelector('.line-service-extra');extra.innerHTML=simpleServiceMarkup(e.target.value,{},r.dataset.uid);extra.hidden=!e.target.value;
+ }calc();});
+ root.addEventListener('click',e=>{
+  const opener=e.target.closest('.suggest-open');if(opener){const input=opener.parentElement.querySelector('input');input.focus();if(typeof input.showPicker==='function'){try{input.showPicker();}catch(err){/* The native list also opens when the user types. */}}return;}
+  const b=e.target.closest('.line-remove');if(!b||rows.length<=1)return;rows=readRows();rows.splice(Number(b.dataset.row),1);render();
+ });
+ render();
+ return {read(){
+  const r=readRows();
+  if(r.some(l=>!['piece','labour'].includes(l.nature)||!simpleCatalog[l.type]||!l.data.operation||l.qty===''||l.price===''||!Number.isInteger(Number(l.qty))||Number(l.qty)<1||Number(l.qty)>999||!Number.isFinite(Number(l.price))||Number(l.price)<0||Number(l.price)>99999.999||!validDiscount(l.discount)))return null;
+  return r.map(l=>{
+   const {operation,...data}=l.data;
+   // The existing project expects an internal designation for invoices.
+   // Derive it from the selected operation instead of asking for another field.
+   if(l.type==='Freinage')data.part=operation;
+   const designation=operation.slice(0,48);
+   return [designation,Number(l.qty),Number(l.price),l.type,data,l.nature,Number(l.discount||0),l.nature==='piece'?l.reference.trim().slice(0,24):''];
+  });
+ }};
+}
+function renderSimpleJobForm(){
+ const form=$('edit-form'),fields=$('fields'),message=$('form-message');
+ if(!cars.length){fields.innerHTML='<p class="empty">Ajoutez d’abord un véhicule. '+link('Véhicules','vehicules/vehicules.html','orange')+'</p>';form.querySelectorAll('button[type=submit]').forEach(b=>b.disabled=true);return;}
+ fields.innerHTML=simpleVehicleMarkup()+formInput('job-date','Date *',todayISO(),'type="date" required')+'<p class="notice wide">Une intervention enregistrée est considérée comme réalisée et peut être facturée.</p><section class="wide lines-section"><h3>Pièces et main-d’œuvre</h3><p class="muted line-intro">Choisissez la nature (pièce ou main-d’œuvre), un type, puis une pièce ou une opération dans les suggestions. Vous pouvez aussi saisir une autre valeur.</p><div id="line-editor"></div><div class="actions-row" style="margin-top:12px"><button id="add-line" class="outline" type="button">＋ Ajouter une ligne</button><span class="sub">10 lignes maximum</span></div><div class="total-row final"><b>Total HT</b><b id="line-total"></b></div></section>';
+ simpleVehicleLookup();
+ const editor=simpleLineEditor();
+ form.addEventListener('submit',e=>{
+ e.preventDefault();message.textContent='';
+ const vid=$('vid').value,car=findCar(vid),lignes=editor.read();
+ if(!car||!val('job-date')||!lignes){message.textContent='Sélectionnez un véhicule et complétez les lignes obligatoires.';return;}
+ const problem=validateServiceDetails(lignes);if(problem){message.textContent=problem;return;}
+ const mileages=lignes.map(l=>l[4]?.mileage).filter(v=>v!==undefined&&v!=='').map(Number);
+ const mileage=mileages.length?Math.max(...mileages):car.km;
+ const id=nextId('INT-',jobs),job={id,vid,date:toFR(val('job-date')),type:interventionTypes(lignes),status:'Terminée',km:mileage,note:'',lignes,invoice:null};
+ jobs.push(job);updateVehicleMileage(job);
+ if(simpleStandalone){
+  persist();
+  message.textContent='Intervention '+id+' enregistrée dans la démonstration. Placez ce fichier dans le dossier interventions du projet pour accéder aux autres pages.';
+  message.classList.add('success-message');form.querySelectorAll('button[type=submit]').forEach(b=>b.disabled=true);
+ }else go(e.submitter?.value==='next'?'factures/addfacture.html?intervention='+encodeURIComponent(id):'interventions/interventions.html?intervention='+id);
+ });
+ if(simpleStandalone)document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href]');if(!a)return;
+  if(/\.html(?:\?|$)/i.test(a.getAttribute('href'))){e.preventDefault();message.textContent='Ce lien fonctionne lorsque cette page est placée dans le dossier interventions du projet Vector Mecanic.';}
+ },true);
+}
+renderSimpleJobForm();
+
+</script></body></html>
